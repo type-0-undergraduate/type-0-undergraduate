@@ -1,0 +1,50 @@
+# 👨‍💻 Malisetty Yaswanth Naidu | Python for Cybersecurity 🚀
+
+Welcome to my GitHub!  
+I’m currently focusing on **Cybersecurity Engineering** and using **Python** as my primary tool.  
+This repo is a **learning journey tracker** — documenting my growth from fundamentals to advanced security automation.
+
+---
+
+## 📌 Learning Journey (Python + Cybersecurity)
+
+### 🛠 Core Python Concepts
+- [x] Variables, Conditionals, Loops
+- [x] Functions & Recursion
+- [ ] File Handling
+- [ ] Regular Expressions
+- [ ] OOP & Modules
+- [ ] Exception Handling
+- [ ] Multithreading / Async
+- [ ] Networking (sockets, scapy)
+
+### 🔐 Cybersecurity Specialization
+- [ ] SOC Analyst – log parsing, SIEM automation
+- [ ] Penetration Testing – exploit dev, payload scripting
+- [ ] Incident Response – forensic scripting
+- [ ] Malware Analysis – PE file parsing, YARA rules
+- [ ] Cloud Security – boto3, GCP SDK, Azure SDK
+
+---
+
+## ⚙️ Ecosystem Tools & Frameworks
+- **Libraries:** scapy, pwntools, cryptography, pandas
+- **Frameworks:** Metasploit Python APIs, Volatility
+- **Automation:** Ansible, Fabric, Paramiko
+- **Cloud Security:** boto3 (AWS), Google Cloud Python SDK
+
+---
+
+## 🎯 Current Focus
+🔹 Building small projects in **Python for Cybersecurity**:  
+- Log analyzer for SOC  
+- Simple port scanner  
+- Brute-force password script  
+- Cloud security checker  
+
+---
+
+## 🌍 Connect With Me
+- 📧 Email: yourmail@example.com  
+- 💼 LinkedIn: [linkedin.com/in/yourname](#)  
+- 🐍 GitHub Community: [Python-Cybersecurity-Community](#)
